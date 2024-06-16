@@ -17,3 +17,6 @@ https://github.com/lekhrajdinkar/02-spring/blob/main/src/main/java/com/lekhraj/j
 
 ### SB_02_Security
 https://github.com/lekhrajdinkar/02-spring/blob/main/src/main/java/com/lekhraj/java/spring/SB_02_Security/topic-security.txt
+
+### SB_99_RESTful_API
+https://github.com/lekhrajdinkar/02-spring/tree/main/src/main/java/com/lekhraj/java/spring/SB_99_RESTful_API/NOTES
